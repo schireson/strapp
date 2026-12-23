@@ -1,13 +1,13 @@
 [tool.poetry]
 name = "strapp"
-version = "0.4.1"
+version = "0.5.0"
 description = ""
 authors = []
 packages = [{ include = "strapp", from = "src" }]
 include = ["src/strapp/py.typed"]
 
 [tool.poetry.dependencies]
-python = "^3.8"
+python = "^3.10"
 
 typing_extensions = { version = ">=3.10", python = "<=3.10" }
 
@@ -23,6 +23,9 @@ datadog = { version = "*", optional = true }
 dramatiq = { version = "*", optional = true, extras = ["redis"] }
 redis = { version = "^4.3.4", optional = true }
 
+greenlet = "^3.5.6"
+pyyaml = "^6.0.5"
+
 [tool.poetry.dev-dependencies]
 bandit = "^1.6.2"
 black = "22.3.0"
@@ -31,6 +34,7 @@ flake8 = "^3.7.9"
 isort = "^4.3.21"
 mypy = "^0.991"
 pydocstyle = "^4.0.1"
+pyyaml = "^6.0.5"
 pytest = "^6.0"
 pytest-mock-resources = { extras = ["docker"], version = "^2.4.3" }
 requests = "^2.26.0"

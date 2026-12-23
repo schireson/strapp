@@ -19,7 +19,7 @@ jobs:
       matrix:
         # Test our minimum version bound, the highest version available,
         # and something in the middle (i.e. what gets run locally).
-        python-version: ["3.8", "3.10", "3.11"]
+        python-version: ["3.10", "3.11", "3.12"]
 
     name: Python ${{ matrix.python-version }} Tests
     steps:
@@ -46,7 +46,7 @@ jobs:
       - name: Install dependencies
         run: make install
 
-      - if: ${{ matrix.python-version == '3.9' }}
+      - if: ${{ matrix.python-version == '3.10' }}
         run: poetry run make lint
 
       - run: poetry run make test
