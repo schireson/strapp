@@ -110,7 +110,7 @@ class HttpClient:
                 auth=auth,
                 timeout=timeout,
                 json=json,
-                stream=None,
+                stream=stream,
             )
             try:
                 response.raise_for_status()
